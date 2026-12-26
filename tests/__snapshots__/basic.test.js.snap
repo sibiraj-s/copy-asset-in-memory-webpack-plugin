@@ -1,22 +1,22 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`should add contenthash to the copied asset with given salt: assets 1`] = `
+exports[`should add contenthash to the copied asset > assets 1`] = `
 [
   "main.js",
   "main.js.map",
-  "js/main-044bd014.js",
+  "js/main-fcfcc2e5.js",
 ]
 `;
 
-exports[`should add contenthash to the copied asset: assets 1`] = `
+exports[`should add contenthash to the copied asset with given salt > assets 1`] = `
 [
   "main.js",
   "main.js.map",
-  "js/main-dd4a453c.js",
+  "js/main-b7aa8a41.js",
 ]
 `;
 
-exports[`should be able to transform file contents: assets 1`] = `
+exports[`should be able to transform file contents > assets 1`] = `
 [
   "main.js",
   "main.js.map",
@@ -24,14 +24,14 @@ exports[`should be able to transform file contents: assets 1`] = `
 ]
 `;
 
-exports[`should deleteOriginalAsset: assets 1`] = `
+exports[`should deleteOriginalAsset > assets 1`] = `
 [
   "js/deleteOriginalAsset-main.js",
   "js/deleteOriginalAsset-main.js.map",
 ]
 `;
 
-exports[`should do copy assets to the new location and interpolate-name: assets 1`] = `
+exports[`should do copy assets to the new location and interpolate-name > assets 1`] = `
 [
   "main.js",
   "main.js.map",
@@ -39,7 +39,7 @@ exports[`should do copy assets to the new location and interpolate-name: assets 
 ]
 `;
 
-exports[`should do copy assets to the new location for a given filter: assets 1`] = `
+exports[`should do copy assets to the new location for a given filter > assets 1`] = `
 [
   "main.js",
   "main.js.map",
@@ -47,7 +47,7 @@ exports[`should do copy assets to the new location for a given filter: assets 1`
 ]
 `;
 
-exports[`should do copy assets to the new location when destination is a string: assets 1`] = `
+exports[`should do copy assets to the new location when destination is a string > assets 1`] = `
 [
   "main.js",
   "main.js.map",
@@ -55,14 +55,14 @@ exports[`should do copy assets to the new location when destination is a string:
 ]
 `;
 
-exports[`should do nothing when there is no change in filename: assets 1`] = `
+exports[`should do nothing when there is no change in filename > assets 1`] = `
 [
   "main.js",
   "main.js.map",
 ]
 `;
 
-exports[`should work along with compression-webpack-plugin: assets 1`] = `
+exports[`should work along with compression-webpack-plugin > assets 1`] = `
 [
   "main.js",
   "main.js.map",

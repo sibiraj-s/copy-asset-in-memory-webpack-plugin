@@ -1,9 +1,9 @@
-const { it, expect } = require('@jest/globals');
-const CompressionPlugin = require('compression-webpack-plugin');
+import { it, expect } from 'vitest';
+import CompressionPlugin from 'compression-webpack-plugin';
 
-const getCompiler = require('./helpers/getCompiler');
-const compile = require('./helpers/compile');
-const CopyAssetInMemoryPlugin = require('../src/index.js');
+import getCompiler from './helpers/getCompiler.js';
+import compile from './helpers/compile.js';
+import CopyAssetInMemoryPlugin from '../src/index.js';
 
 const getAssetNames = (stats) => {
   const { assets } = stats.compilation;

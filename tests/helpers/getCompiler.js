@@ -1,13 +1,13 @@
-const path = require('path');
+import path from 'node:path';
 
-const webpack = require('webpack');
+import webpack from 'webpack';
 
 const getCompiler = (entry, outputOptions = {}) => {
   const compiler = webpack({
     entry: entry || './index.js',
     mode: 'production',
     devtool: 'source-map',
-    context: path.resolve(__dirname, '../fixtures'),
+    context: path.resolve(import.meta.dirname, '../fixtures'),
     output: {
       clean: true,
       ...outputOptions,
@@ -17,4 +17,4 @@ const getCompiler = (entry, outputOptions = {}) => {
   return compiler;
 };
 
-module.exports = getCompiler;
+export default getCompiler;

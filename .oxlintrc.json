@@ -2,7 +2,7 @@
   "$schema": "./node_modules/oxlint/configuration_schema.json",
   "plugins": [
     "import",
-    "jest",
+    "vitest",
     "node",
     "promise",
     "oxc",
